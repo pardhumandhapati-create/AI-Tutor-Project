@@ -1,0 +1,150 @@
+﻿input_line,record_id,category,topic,content_type,title,syntax_status,expected_output_present,review_flags,source_file,source_sheet,source_row
+1,,Linked Lists,Circular Linked List,concept,What is a circular linked list?,NOT CHECKED,False,Python code is missing or placeholder | Expected output missing or placeholder,25CS2207E - S1 - DataSet/GROUP3_2500032285_DSA.xlsx,Data_Format,2
+2,,Linked Lists,Circular Linked List,worked_example,Trace a circular linked list,PASS,True,,25CS2207E - S1 - DataSet/GROUP3_2500032285_DSA.xlsx,Data_Format,3
+3,,Linked Lists,Circular Linked List,algorithm,Algorithm to traverse a circular linked list,FAIL,False,Python syntax error at line 1: invalid syntax | Expected output missing or placeholder,25CS2207E - S1 - DataSet/GROUP3_2500032285_DSA.xlsx,Data_Format,4
+4,,Linked Lists,Circular Linked List,python_code,Create and traverse a circular linked list,PASS,True,,25CS2207E - S1 - DataSet/GROUP3_2500032285_DSA.xlsx,Data_Format,5
+5,,Linked Lists,Circular Linked List,problem,Count the nodes in a circular linked list,PASS,True,,25CS2207E - S1 - DataSet/GROUP3_2500032285_DSA.xlsx,Data_Format,6
+6,EX001,Arrays,Array Traversal,concept,What is Array Traversal?,NOT CHECKED,False,Python code is missing or placeholder | Expected output missing or placeholder,25CS2207E - S1 - DataSet/Group01_2500030702_DSA.xlsx,Sheet1,2
+7,EX002,Arrays,Array Traversal,python_code,Print All Elements of an Array,PASS,True,,25CS2207E - S1 - DataSet/Group01_2500030702_DSA.xlsx,Sheet1,3
+8,EX003,Arrays,Array Updating,python_code,Update an Array Element,PASS,True,,25CS2207E - S1 - DataSet/Group01_2500030702_DSA.xlsx,Sheet1,8
+9,EX004,Arrays,Array Traversal,problem,Find the Sum of Array Elements,PASS,True,,25CS2207E - S1 - DataSet/Group01_2500030702_DSA.xlsx,Sheet1,11
+10,EX005,Arrays,Array Updating,problem,Double Every Array Element,PASS,True,,25CS2207E - S1 - DataSet/Group01_2500030702_DSA.xlsx,Sheet1,16
+14,AR004,Arrays,Insertion and deletion,python_code,Insert and delete elements in a Python list,PASS,True,,25CS2207E - S1 - DataSet/Group01_2500031079_DSA.xlsx,Data_Format,5
+19,EX007,Arrays,Searching in Arrays,python_code,Find 23 using binary search,PASS,True,,25CS2207E - S1 - DataSet/Group01_2500031427_DSA.xlsx,Data_Format,5
+24,,Arrays,Array Operations,python_code,Python Program: Reverse and Rotate an Array,PASS,True,,25CS2207E - S1 - DataSet/Group01_2500031814_DSA.xlsx,DSA_Records,5
+25,,Arrays,Array Operations,problem,Problem: Rotate an Array Right by K Positions,PASS,True,,25CS2207E - S1 - DataSet/Group01_2500031814_DSA.xlsx,DSA_Records,6
+29,EX004,Arrays,Two-pointer Array Problems,python_code,Reverse an array using two pointers,PASS,True,,25CS2207E - S1 - DataSet/Group01_2500032573_DSA.xlsx,Data_Format,5
+30,EX005,Arrays,Two-pointer Array Problems,problem,Remove duplicates in-place from a sorted array,PASS,True,,25CS2207E - S1 - DataSet/Group01_2500032573_DSA.xlsx,Data_Format,6
+31,EX001,Arrays,Array Traversal,python_code,Print the first element of an array,PASS,True,,25CS2207E - S1 - DataSet/Group01_2500080179_DSA.xlsx,Arrays Questions,2
+32,EX002,Arrays,Array Insertion,python_code,Insert an element into an array,PASS,True,,25CS2207E - S1 - DataSet/Group01_2500080179_DSA.xlsx,Arrays Questions,3
+33,EX003,Arrays,Array Deletion,python_code,Delete an element from an array,PASS,True,,25CS2207E - S1 - DataSet/Group01_2500080179_DSA.xlsx,Arrays Questions,4
+34,EX004,Arrays,Array Basics,problem,Find the sum of array elements,PASS,True,,25CS2207E - S1 - DataSet/Group01_2500080179_DSA.xlsx,Arrays Questions,5
+35,EX005,Arrays,Array Searching,problem,Find the largest element in an array,PASS,True,,25CS2207E - S1 - DataSet/Group01_2500080179_DSA.xlsx,Arrays Questions,6
+47,,Strings,String Comparison and Manipulation,python_code,Compare Two Strings Lexicographically and Case-Insensitively,PASS,True,,25CS2207E - S1 - DataSet/Group02_2500032258_DSA.xlsx,DSA_Dataset,8
+48,,Strings,String Comparison and Manipulation,python_code,Build and Manipulate Strings Using join() and Slicing,PASS,True,,25CS2207E - S1 - DataSet/Group02_2500032258_DSA.xlsx,DSA_Dataset,9
+49,,Strings,String Comparison and Manipulation,problem,Compare Two Strings Containing Backspace Characters (#),PASS,True,,25CS2207E - S1 - DataSet/Group02_2500032258_DSA.xlsx,DSA_Dataset,10
+50,,Strings,String Comparison and Manipulation,problem,Normalize Irregular Whitespace and Capitalization in a String,PASS,True,,25CS2207E - S1 - DataSet/Group02_2500032258_DSA.xlsx,DSA_Dataset,11
+52,,Strings,Common string problem-solving patterns,worked_example,Check whether a string is a palindrome using two pointers,PASS,True,,25CS2207E - S1 - DataSet/Group02_2500080011_DSA.xlsx,DSA Records,3
+53,,Strings,Common string problem-solving patterns,algorithm,Find the longest substring without repeating characters: step-by-step method,PASS,True,,25CS2207E - S1 - DataSet/Group02_2500080011_DSA.xlsx,DSA Records,4
+54,,Strings,Common string problem-solving patterns,python_code,Count the frequency of each character in a string,PASS,True,,25CS2207E - S1 - DataSet/Group02_2500080011_DSA.xlsx,DSA Records,5
+55,,Strings,Common string problem-solving patterns,problem,Find the length of the longest substring without repeated characters,PASS,True,,25CS2207E - S1 - DataSet/Group02_2500080011_DSA.xlsx,DSA Records,6
+57,,Linked Lists,Linked-list fundamentals and node structure,worked_example,Build a linked list containing three values,PASS,True,,25CS2207E - S1 - DataSet/Group03_2500030149_DSA.xlsx,DSA Records,3
+58,,Linked Lists,Linked-list fundamentals and node structure,python_code,Implement a Node class and display a linked list,PASS,True,,25CS2207E - S1 - DataSet/Group03_2500030149_DSA.xlsx,DSA Records,5
+59,,Linked Lists,Linked-list fundamentals and node structure,problem,Count the nodes in a singly linked list,PASS,True,,25CS2207E - S1 - DataSet/Group03_2500030149_DSA.xlsx,DSA Records,6
+61,,Linked Lists,Singly Linked-List Traversal and Search,worked_example,Trace a traversal of a singly linked list,PASS,True,,25CS2207E - S1 - DataSet/Group03_2500030813_DSA.xlsx,DSA Records,3
+62,,Linked Lists,Singly Linked-List Traversal and Search,algorithm,Steps to traverse a singly linked list,PASS,True,,25CS2207E - S1 - DataSet/Group03_2500030813_DSA.xlsx,DSA Records,4
+63,,Linked Lists,Singly Linked-List Traversal and Search,python_code,Search for a target value in a singly linked list,PASS,True,,25CS2207E - S1 - DataSet/Group03_2500030813_DSA.xlsx,DSA Records,5
+64,,Linked Lists,Singly Linked-List Traversal and Search,problem,Find 18 in a singly linked list,PASS,True,,25CS2207E - S1 - DataSet/Group03_2500030813_DSA.xlsx,DSA Records,6
+65,LL001,Linked Lists,Insertion in Singly Linked List,concept,What is insertion at beginning?,NOT CHECKED,False,Python code is missing or placeholder | Expected output missing or placeholder,25CS2207E - S1 - DataSet/Group03_2500031173_DSA.xlsx,Questions,2
+66,LL002,Linked Lists,Insertion in Singly Linked List,coding,Insert 5 at beginning of list 10->20->30,PASS,True,,25CS2207E - S1 - DataSet/Group03_2500031173_DSA.xlsx,Questions,3
+67,LL003,Linked Lists,Insertion in Singly Linked List,concept,What happens during insertion at end?,NOT CHECKED,False,Python code is missing or placeholder | Expected output missing or placeholder,25CS2207E - S1 - DataSet/Group03_2500031173_DSA.xlsx,Questions,4
+68,LL004,Linked Lists,Insertion in Singly Linked List,coding,Insert 25 after 20 in list 10->20->30,FAIL,True,Python syntax error at line 1: invalid syntax,25CS2207E - S1 - DataSet/Group03_2500031173_DSA.xlsx,Questions,5
+69,LL005,Linked Lists,Insertion in Singly Linked List,concept,Why is linked list insertion efficient?,NOT CHECKED,False,Python code is missing or placeholder | Expected output missing or placeholder,25CS2207E - S1 - DataSet/Group03_2500031173_DSA.xlsx,Questions,6
+73,,Linked Lists,Singly Linked List,python_code,Python deletion by value,PASS,True,,25CS2207E - S1 - DataSet/Group03_2500031475_DSA.xlsx,Data_Format,5
+76,LL002,Linked Lists,Doubly Linked Lists,python_code,Create a doubly linked list and print it in both directions,PASS,True,,25CS2207E - S1 - DataSet/Group03_2500031963_DSA.xlsx,Data_Format,3
+77,LL003,Linked Lists,Doubly Linked Lists,algorithm,Insert a new node at the beginning of a doubly linked list,PASS,True,,25CS2207E - S1 - DataSet/Group03_2500031963_DSA.xlsx,Data_Format,4
+78,LL004,Linked Lists,Doubly Linked Lists,algorithm,Delete the first node containing a given value,PASS,True,,25CS2207E - S1 - DataSet/Group03_2500031963_DSA.xlsx,Data_Format,5
+79,LL005,Linked Lists,Doubly Linked Lists,problem,Reverse a doubly linked list by swapping links,PASS,True,,25CS2207E - S1 - DataSet/Group03_2500031963_DSA.xlsx,Data_Format,6
+83,,Graph Algorithms,Depth-First Search (DFS),python_code,Implement DFS using a Python stack,PASS,True,,25CS2207E - S1 - DataSet/Group03_2500032121_DSA.xlsx,DSA Records,5
+84,,Graph Algorithms,Depth-First Search (DFS),problem,Use DFS to check whether a path exists,PASS,True,,25CS2207E - S1 - DataSet/Group03_2500032121_DSA.xlsx,DSA Records,6
+87,STK003,Stacks,Stack Fundamentals,algorithm,Step-by-step method to perform stack operations,PASS,True,,25CS2207E - S1 - DataSet/Group04_2500030163_DSA.xlsx,DSA_Records,4
+88,STK004,Stacks,Stack Fundamentals,python_code,Implement a basic stack using a Python list,PASS,True,,25CS2207E - S1 - DataSet/Group04_2500030163_DSA.xlsx,DSA_Records,5
+89,STK005,Stacks,Stack Fundamentals,problem,Determine the final stack and analyze its complexity,PASS,True,,25CS2207E - S1 - DataSet/Group04_2500030163_DSA.xlsx,DSA_Records,6
+93,,Stacks,Stack using linked list,python_code,Implement a stack with linked nodes,PASS,True,,25CS2207E - S1 - DataSet/Group04_2500031500_DSA.xlsx,Data_Format,5
+98,,Stacks,"Infix, Postfix and Expression Evaluation",python_code,Write a Python program to evaluate a postfix expression,PASS,True,,25CS2207E - S1 - DataSet/Group04_2500032286_DSA_CORRECTED.xlsx,DSA_Records,5
+100,,Queues,Queue fundamentals and FIFO,concept,What is a Queue and the FIFO Principle?,PASS,True,,25CS2207E - S1 - DataSet/Group05_2500030213_DSA-v3.xlsx,Dataset,2
+101,,Queues,Queue fundamentals and FIFO,worked_example,Tracing Enqueue and Dequeue Operations on a Queue,PASS,True,,25CS2207E - S1 - DataSet/Group05_2500030213_DSA-v3.xlsx,Dataset,3
+102,,Queues,Queue fundamentals and FIFO,algorithm,"Algorithm for Enqueue, Dequeue, and Peek Operations",PASS,True,,25CS2207E - S1 - DataSet/Group05_2500030213_DSA-v3.xlsx,Dataset,4
+103,,Queues,Queue fundamentals and FIFO,python_code,Implement Basic FIFO Queue Operations Using collections.deque,PASS,True,,25CS2207E - S1 - DataSet/Group05_2500030213_DSA-v3.xlsx,Dataset,5
+104,,Queues,Queue fundamentals and FIFO,problem,Simulate a Printer Job Queue and Compare List vs. Deque Complexity,PASS,True,,25CS2207E - S1 - DataSet/Group05_2500030213_DSA-v3.xlsx,Dataset,6
+105,,Queues,Queue Operations,concept,Enqueue Operation: Adding an Element at the Rear,PASS,True,,25CS2207E - S1 - DataSet/Group05_2500030853_DSA.xlsx,DSA_Data,2
+106,,Queues,Queue Operations,concept,Dequeue Operation: Removing an Element from the Front,PASS,True,,25CS2207E - S1 - DataSet/Group05_2500030853_DSA.xlsx,DSA_Data,3
+107,,Queues,Queue Operations,concept,FIFO Principle Shown Through Enqueue and Dequeue,PASS,True,,25CS2207E - S1 - DataSet/Group05_2500030853_DSA.xlsx,DSA_Data,4
+108,,Queues,Queue Operations,algorithm,Step-by-Step Enqueue Algorithm for a Fixed-Size Queue,PASS,True,,25CS2207E - S1 - DataSet/Group05_2500030853_DSA.xlsx,DSA_Data,5
+109,,Queues,Queue Operations,algorithm,Step-by-Step Dequeue Algorithm for a Fixed-Size Queue,PASS,True,,25CS2207E - S1 - DataSet/Group05_2500030853_DSA.xlsx,DSA_Data,6
+110,,Queues,Queue Operations,concept,Queue Overflow and Underflow in Enqueue and Dequeue,PASS,True,,25CS2207E - S1 - DataSet/Group05_2500030853_DSA.xlsx,DSA_Data,7
+111,,Queues,Queue Operations,worked_example,Worked Example: Tracing a Mixed Sequence of Enqueue and Dequeue,PASS,True,,25CS2207E - S1 - DataSet/Group05_2500030853_DSA.xlsx,DSA_Data,8
+112,,Queues,Queue Operations,python_code,Complete Python Queue Class with Enqueue and Dequeue Using deque,PASS,True,,25CS2207E - S1 - DataSet/Group05_2500030853_DSA.xlsx,DSA_Data,9
+113,,Queues,Queue Operations,problem,Problem: Find Dequeued Values and Final Queue After a Sequence of Operations,PASS,True,,25CS2207E - S1 - DataSet/Group05_2500030853_DSA.xlsx,DSA_Data,10
+114,,Queues,Queue Operations,concept,Time and Space Complexity of Enqueue and Dequeue,PASS,True,,25CS2207E - S1 - DataSet/Group05_2500030853_DSA.xlsx,DSA_Data,11
+118,,Queues,Queue implementation using Python,python_code,Implement a queue in Python,PASS,True,,25CS2207E - S1 - DataSet/Group05_2500031283_DSA.xlsx,Data_Format,5
+123,,Queues,Priority Queue and Heap Introduction,python_code,Implementing a Priority Queue Using Python's heapq Module,PASS,True,,25CS2207E - S1 - DataSet/Group05_2500032292_DSA.xlsx,DSA_Records,5
+124,,Queues,Priority Queue and Heap Introduction,problem,Find the k Smallest Scores from an Unsorted List Using a Min-Heap,PASS,True,,25CS2207E - S1 - DataSet/Group05_2500032292_DSA.xlsx,DSA_Records,6
+128,v004,Queues,Queue Applications,python_code,Simulate a printer queue,PASS,True,,25CS2207E - S1 - DataSet/Group05_2500080063_DSA.xlsx,Queue Applications,5
+129,v005,Queues,Queue Applications,problem,Calculate waiting and turnaround times using FCFS,PASS,True,,25CS2207E - S1 - DataSet/Group05_2500080063_DSA.xlsx,Queue Applications,6
+133,,Searching,Binary Search,python_code,Implement iterative binary search,PASS,True,,25CS2207E - S1 - DataSet/Group06_2500031519_DSA.xlsx,Data_Format,5
+135,EX001,Searching,Linear Search,problem,Find 25 in a list,PASS,True,,25CS2207E - S1 - DataSet/Group06_2500032071_DSA.xlsx,Sheet1,6
+136,EX002,Searching,Binary Search,problem,Find 30 in a sorted list,PASS,True,,25CS2207E - S1 - DataSet/Group06_2500032071_DSA.xlsx,Sheet1,17
+137,EX003,Searching,Recursive Binary Search,problem,Find 40 using recursion,FAIL,True,Python syntax error at line 1: expected an indented block after function definition on line 1,25CS2207E - S1 - DataSet/Group06_2500032071_DSA.xlsx,Sheet1,40
+138,EX004,Searching,Binary Search,problem,Find the first occurrence of 20,PASS,True,,25CS2207E - S1 - DataSet/Group06_2500032071_DSA.xlsx,Sheet1,63
+139,EX005,Searching,Rotated Binary Search,problem,Find 0 in a rotated array,PASS,True,,25CS2207E - S1 - DataSet/Group06_2500032071_DSA.xlsx,Sheet1,90
+143,,Searching,First/Last Occurrence and Boundary Searches,python_code,"Python program for first, last and boundary positions",PASS,True,,25CS2207E - S1 - DataSet/Group06_2500032379_DSA.xlsx,DSA_Records,5
+144,,Searching,First/Last Occurrence and Boundary Searches,problem,Count how many times a value occurs in a sorted list,PASS,True,,25CS2207E - S1 - DataSet/Group06_2500032379_DSA.xlsx,DSA_Records,6
+148,EX004,Sorting,Sorting Fundamentals and Stability,python_code,Implement Stable Insertion Sort in Python,PASS,True,,25CS2207E - S1 - DataSet/Group07_2500030437_DSA.xlsx,DSA Records,5
+149,EX005,Sorting,Sorting Fundamentals and Stability,problem,Identify Why Selection Sort Is Unstable,PASS,True,,25CS2207E - S1 - DataSet/Group07_2500030437_DSA.xlsx,DSA Records,6
+150,,Sorting,Sorting,concept,What is Bubble Sort and how does it work?,PASS,True,,25CS2207E - S1 - DataSet/Group07_2500030929_DSA_Updated.xlsx,DSA_Records,2
+151,,Sorting,Sorting,worked_example,"Sort [7, 4, 2, 9, 1] using Bubble Sort",PASS,True,,25CS2207E - S1 - DataSet/Group07_2500030929_DSA_Updated.xlsx,DSA_Records,3
+152,,Sorting,Sorting,algorithm,Write the step-by-step algorithm for Bubble Sort,PASS,True,,25CS2207E - S1 - DataSet/Group07_2500030929_DSA_Updated.xlsx,DSA_Records,4
+153,,Sorting,Sorting,python_code,Implement Bubble Sort in Python 3,PASS,True,,25CS2207E - S1 - DataSet/Group07_2500030929_DSA_Updated.xlsx,DSA_Records,5
+154,,Sorting,Sorting,problem,Analyze optimized Bubble Sort on an already sorted list,PASS,True,,25CS2207E - S1 - DataSet/Group07_2500030929_DSA_Updated.xlsx,DSA_Records,6
+158,EX007,Sorting,Selection Sort,python_code,Sort a list using selection sort,FAIL,True,Python syntax error at line 1: unexpected character after line continuation character,25CS2207E - S1 - DataSet/Group07_2500031344_DSA.xlsx,Data_Format,5
+163,,Sorting,Insertion Sort,python_code,Sort a Python list using insertion sort,PASS,True,,25CS2207E - S1 - DataSet/Group07_2500031644_DSA.xlsx,Data_Format,5
+166,EX002,Sorting,Merge Sort,python_code,Merge two sorted lists,PASS,True,,25CS2207E - S1 - DataSet/Group07_2500032093_DSA.xlsx,Merge Sort Dataset,3
+167,EX003,Sorting,Merge Sort,problem,"Sort [38, 27, 43, 3] with merge sort",PASS,True,,25CS2207E - S1 - DataSet/Group07_2500032093_DSA.xlsx,Merge Sort Dataset,4
+168,EX004,Sorting,Merge Sort,problem,Show that merge sort is stable,PASS,True,,25CS2207E - S1 - DataSet/Group07_2500032093_DSA.xlsx,Merge Sort Dataset,5
+169,EX005,Sorting,Merge Sort,problem,Count inversions using merge sort,PASS,True,,25CS2207E - S1 - DataSet/Group07_2500032093_DSA.xlsx,Merge Sort Dataset,6
+173,,Sorting,Sorting,python_code,Python program to sort a list using Quick Sort,PASS,True,,25CS2207E - S1 - DataSet/Group07_2500032383_DSA.xlsx,DSA Records,5
+178,,Sorting,Non-Comparison Sorting,python_code,Implement Counting Sort for non-negative integers,PASS,True,,25CS2207E - S1 - DataSet/Group07_2500080113_DSA.xlsx.xlsx,DSA Records,5
+183,,Trees,Binary Tree Basics,python_code,"Inspect Basic Binary Tree Terminology (Root, Internal Nodes, Leaves, and Edges) in Python",PASS,True,,25CS2207E - S1 - DataSet/Group08_2500030455.xlsx,DSA_Records,5
+184,,Trees,Binary Tree Basics,problem,Calculate Maximum Nodes at Level L and Minimum/Maximum Nodes for Binary Tree Height h,PASS,True,,25CS2207E - S1 - DataSet/Group08_2500030455.xlsx,DSA_Records,6
+188,,Trees,Tree Traversals,python_code,"Python program for preorder, inorder and postorder traversal",PASS,True,,25CS2207E - S1 - DataSet/Group08_2500031371_DSA.xlsx,DSA_Records,5
+190,DSA-001,Trees,Level-order traversal,concept,What is Level-Order Traversal?,PASS,True,,25CS2207E - S1 - DataSet/Group08_2500031747_DSA.xlsx,DSA_Records,2
+191,DSA-002,Trees,Level-order traversal,worked_example,Trace Level-Order Traversal on a Binary Tree of 7 Nodes,PASS,True,,25CS2207E - S1 - DataSet/Group08_2500031747_DSA.xlsx,DSA_Records,3
+192,DSA-003,Trees,Level-order traversal,algorithm,Steps of the Queue-Based Level-Order Traversal Algorithm,PASS,True,,25CS2207E - S1 - DataSet/Group08_2500031747_DSA.xlsx,DSA_Records,4
+193,DSA-004,Trees,Level-order traversal,python_code,Python Program for Level-Order Traversal of a Binary Tree,PASS,True,,25CS2207E - S1 - DataSet/Group08_2500031747_DSA.xlsx,DSA_Records,5
+194,DSA-005,Trees,Level-order traversal,problem,Print Each Level Separately and Analyze the Complexity,PASS,True,,25CS2207E - S1 - DataSet/Group08_2500031747_DSA.xlsx,DSA_Records,6
+195,V001,Trees,"Tree height, depth and leaf nodes",concept,Understand and calculate tree height,PASS,True,,25CS2207E - S1 - DataSet/Group08_2500080133_DSA.xlsx,DSA_Trees,2
+196,V002,Trees,"Tree height, depth and leaf nodes",worked_example,Find the depth of a given node,PASS,True,,25CS2207E - S1 - DataSet/Group08_2500080133_DSA.xlsx,DSA_Trees,3
+197,V003,Trees,"Tree height, depth and leaf nodes",algorithm,Traverse a tree to print leaf nodes,PASS,True,,25CS2207E - S1 - DataSet/Group08_2500080133_DSA.xlsx,DSA_Trees,4
+198,V004,Trees,"Tree height, depth and leaf nodes",python_code,Python program to calculate binary tree height,PASS,True,,25CS2207E - S1 - DataSet/Group08_2500080133_DSA.xlsx,DSA_Trees,5
+199,V005,Trees,"Tree height, depth and leaf nodes",problem,Find tree height and count leaf nodes,PASS,True,,25CS2207E - S1 - DataSet/Group08_2500080133_DSA.xlsx,DSA_Trees,6
+203,,Graphs,Graph Representation,python_code,Create and print an undirected adjacency matrix,PASS,True,,25CS2207E - S1 - DataSet/Group09_2500031052_DSA-3.xlsx,Student_Data,5
+204,,Graphs,Graph Representation,problem,Check whether two vertices are directly connected,PASS,True,,25CS2207E - S1 - DataSet/Group09_2500031052_DSA-3.xlsx,Student_Data,6
+206,,Graphs,Breadth-first search (BFS),example,Tracing BFS Level-by-Level on a 6-Vertex Graph,PASS,True,,25CS2207E - S1 - DataSet/Group09_2500031779_DSA.xlsx,Data_Format,3
+208,,Graphs,Breadth-first search (BFS),python_code,Implement Breadth-First Search on an Adjacency List in Python,PASS,True,,25CS2207E - S1 - DataSet/Group09_2500031779_DSA.xlsx,Data_Format,5
+209,,Graphs,Breadth-first search (BFS),problem,Find the Shortest Path and Minimum Number of Edges Between Two Nodes Using BFS,PASS,True,,25CS2207E - S1 - DataSet/Group09_2500031779_DSA.xlsx,Data_Format,6
+213,,Graphs,Connected Components and Path Finding,python_code,Count connected components using DFS in Python,PASS,True,,25CS2207E - S1 - DataSet/Group09_2500032486_DSA.xlsx,DSA Records,5
+216,EX002,Graphs,Cycle Detection,worked_example,Identify a cycle in a small undirected graph,PASS,True,,25CS2207E - S1 - DataSet/Group09_2500080151_DSA.xlsx.xlsx,DSA Records,3
+218,EX004,Graphs,Cycle Detection,python_code,Detect a cycle in an undirected graph using DFS,PASS,True,,25CS2207E - S1 - DataSet/Group09_2500080151_DSA.xlsx.xlsx,DSA Records,5
+219,EX005,Graphs,Cycle Detection,problem,Check whether an undirected graph contains a cycle,PASS,True,,25CS2207E - S1 - DataSet/Group09_2500080151_DSA.xlsx.xlsx,DSA Records,6
+221,,Algorithms,Algorithm Fundamentals,worked_example,Worked Example: Analyze a Simple Counting Loop,PASS,True,,25CS2207E - S1 - DataSet/Group10_2500030684_DSA.xlsx,DSA_Records,3
+222,,Algorithms,Algorithm Fundamentals,algorithm,Step-by-Step Method to Find the Largest Element,FAIL,True,Python syntax error at line 1: invalid syntax,25CS2207E - S1 - DataSet/Group10_2500030684_DSA.xlsx,DSA_Records,4
+223,,Algorithms,Algorithm Fundamentals,python_code,Python Program: Find the Largest Number and Count Comparisons,PASS,True,,25CS2207E - S1 - DataSet/Group10_2500030684_DSA.xlsx,DSA_Records,5
+224,,Algorithms,Algorithm Analysis,problem,Problem: Determine the Complexity of Nested Loops,PASS,True,,25CS2207E - S1 - DataSet/Group10_2500030684_DSA.xlsx,DSA_Records,6
+225,1,Algorithms,Recursion and base cases,concept,Introduction to Recursion and Base Cases,NOT CHECKED,False,Python code is missing or placeholder | Expected output missing or placeholder,25CS2207E - S1 - DataSet/Group10_2500031074_DSA.xlsx,Dataset,2
+226,2,Algorithms,Recursion and base cases,worked_example,Worked Example: Factorial Using Recursion,PASS,True,,25CS2207E - S1 - DataSet/Group10_2500031074_DSA.xlsx,Dataset,3
+227,3,Algorithms,Recursion and base cases,algorithm,Step-by-Step Recursive Algorithm to Find the Sum of First n Natural Numbers,FAIL,True,Python syntax error at line 1: invalid syntax,25CS2207E - S1 - DataSet/Group10_2500031074_DSA.xlsx,Dataset,4
+228,4,Algorithms,Recursion and base cases,python_code,Python Program: Calculate the Sum Using Recursion,PASS,True,,25CS2207E - S1 - DataSet/Group10_2500031074_DSA.xlsx,Dataset,5
+229,5,Algorithms,Recursion and base cases,problem,Problem: Identify the Base Case in a Recursive Function,PASS,True,,25CS2207E - S1 - DataSet/Group10_2500031074_DSA.xlsx,Dataset,6
+230,,Algorithms,Backtracking,concept,"Backtracking: Meaning, Core Steps, and When to Use It",PASS,True,,25CS2207E - S1 - DataSet/Group10_2500031416_DSA.xlsx,DSA_Backtracking,2
+231,,Algorithms,Backtracking,worked_example,Trace All Valid Paths Through a 2-by-2 Maze,PASS,True,,25CS2207E - S1 - DataSet/Group10_2500031416_DSA.xlsx,DSA_Backtracking,3
+232,,Algorithms,Backtracking,algorithm,Solve the Four-Queens Problem Using Row-by-Row Backtracking,PASS,True,,25CS2207E - S1 - DataSet/Group10_2500031416_DSA.xlsx,DSA_Backtracking,4
+233,,Algorithms,Backtracking,python_code,Generate Every Permutation of a List Using Backtracking,PASS,True,,25CS2207E - S1 - DataSet/Group10_2500031416_DSA.xlsx,DSA_Backtracking,5
+234,,Algorithms,Backtracking,problem,Find All Subsets That Add Up to a Target Sum,PASS,True,,25CS2207E - S1 - DataSet/Group10_2500031416_DSA.xlsx,DSA_Backtracking,6
+235,,Algorithms,Backtracking,concept,Understand the State-Space Tree and Pruning in Backtracking,PASS,True,,25CS2207E - S1 - DataSet/Group10_2500031416_DSA.xlsx,DSA_Backtracking,7
+236,,Algorithms,Backtracking,worked_example,Build Binary Strings of Length Three Without Consecutive Ones,PASS,True,,25CS2207E - S1 - DataSet/Group10_2500031416_DSA.xlsx,DSA_Backtracking,8
+237,,Algorithms,Backtracking,algorithm,Search for a Word in a Character Grid Using Backtracking,PASS,True,,25CS2207E - S1 - DataSet/Group10_2500031416_DSA.xlsx,DSA_Backtracking,9
+238,,Algorithms,Backtracking,python_code,Generate All Two-Element Combinations Using Backtracking,PASS,True,,25CS2207E - S1 - DataSet/Group10_2500031416_DSA.xlsx,DSA_Backtracking,10
+239,,Algorithms,Backtracking,problem,Generate All Valid Parentheses Combinations for Three Pairs,PASS,True,,25CS2207E - S1 - DataSet/Group10_2500031416_DSA.xlsx,DSA_Backtracking,11
+241,,Algorithms,Dynamic Programming,worked_example,How can dynamic programming calculate the 6th Fibonacci number?,PASS,True,,25CS2207E - S1 - DataSet/Group10_2500032138_DSA_Completed.xlsx,DSA_Records,3
+243,,Algorithms,Dynamic Programming,python_code,How many ways can a person climb 5 stairs by taking 1 or 2 steps at a time?,PASS,True,,25CS2207E - S1 - DataSet/Group10_2500032138_DSA_Completed.xlsx,DSA_Records,5
+244,,Algorithms,Dynamic Programming,problem,What is the minimum cost path through a grid when only right and down moves are allowed?,PASS,True,,25CS2207E - S1 - DataSet/Group10_2500032138_DSA_Completed.xlsx,DSA_Records,6
+246,,Algorithms,Dynamic Programming,worked_example,Worked example: Fibonacci using memoization,PASS,True,,25CS2207E - S1 - DataSet/Group10_2500032519_DSA.xlsx,DSA_Records,3
+248,,Algorithms,Dynamic Programming,python_code,Fibonacci using tabulation with exact output,PASS,True,,25CS2207E - S1 - DataSet/Group10_2500032519_DSA.xlsx,DSA_Records,5
+249,,Algorithms,Dynamic Programming,problem,Problem: Count ways to climb 5 steps,PASS,True,,25CS2207E - S1 - DataSet/Group10_2500032519_DSA.xlsx,DSA_Records,6
+252,DCA003,Algorithms,Divide and Conquer,algorithm,Steps of Binary Search Using Divide and Conquer,PASS,True,,25CS2207E - S1 - DataSet/Group10_2500080163_DSA.xlsx,DSA Dataset,4
+253,DCA004,Algorithms,Divide and Conquer,python_code,Implement Merge Sort Using Divide and Conquer,PASS,True,,25CS2207E - S1 - DataSet/Group10_2500080163_DSA.xlsx,DSA Dataset,5
+254,DCA005,Algorithms,Divide and Conquer,problem,Analyze the Time Complexity of Quick Sort,PASS,True,,25CS2207E - S1 - DataSet/Group10_2500080163_DSA.xlsx,DSA Dataset,6
+256,EX002,Linked Lists,Linked List Traversal,python_code,Print linked list values,PASS,True,,25CS2207E - S1 - DataSet/Group3_2500080258_DSA.xlsx,Data_Format,3
+257,EX003,Linked Lists,Linked List Insertion,problem,Add a node at the start,PASS,True,,25CS2207E - S1 - DataSet/Group3_2500080258_DSA.xlsx,Data_Format,4
+258,EX004,Linked Lists,Linked List Searching,python_code,Find 20 in a linked list,PASS,True,,25CS2207E - S1 - DataSet/Group3_2500080258_DSA.xlsx,Data_Format,5

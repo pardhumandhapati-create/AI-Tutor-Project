@@ -1,0 +1,84 @@
+DSA ENCODED SEQUENCE LENGTH ANALYSIS
+============================================================
+Lengths include BOS and EOS tokens.
+This report helps choose a model block size.
+
+TRAIN SPLIT
+---------------------------------------------
+Records: 207
+Total tokens: 74024
+Average length: 357.60
+Minimum length: 100
+Maximum length: 912
+50th percentile (median): 321
+75th percentile: 460
+90th percentile: 639
+95th percentile: 701
+
+Records that fit within each block size:
+   128:  13/207 records (6.3%)
+   256:  67/207 records (32.4%)
+   512: 167/207 records (80.7%)
+  1024: 207/207 records (100.0%)
+
+VALIDATION SPLIT
+---------------------------------------------
+Records: 25
+Total tokens: 9489
+Average length: 379.56
+Minimum length: 153
+Maximum length: 761
+50th percentile (median): 380
+75th percentile: 447
+90th percentile: 538
+95th percentile: 557
+
+Records that fit within each block size:
+   128:   0/25 records (0.0%)
+   256:   4/25 records (16.0%)
+   512:  22/25 records (88.0%)
+  1024:  25/25 records (100.0%)
+
+TEST SPLIT
+---------------------------------------------
+Records: 27
+Total tokens: 9138
+Average length: 338.44
+Minimum length: 104
+Maximum length: 734
+50th percentile (median): 333
+75th percentile: 456
+90th percentile: 573
+95th percentile: 636
+
+Records that fit within each block size:
+   128:   2/27 records (7.4%)
+   256:   9/27 records (33.3%)
+   512:  23/27 records (85.2%)
+  1024:  27/27 records (100.0%)
+
+ALL SPLITS COMBINED SPLIT
+---------------------------------------------
+Records: 259
+Total tokens: 92651
+Average length: 357.73
+Minimum length: 100
+Maximum length: 912
+50th percentile (median): 329
+75th percentile: 456
+90th percentile: 622
+95th percentile: 701
+
+Records that fit within each block size:
+   128:  15/259 records (5.8%)
+   256:  80/259 records (30.9%)
+   512: 212/259 records (81.9%)
+  1024: 259/259 records (100.0%)
+
+INTERPRETATION
+---------------------------------------------
+- A block size is the maximum token context processed at once.
+- A record longer than the chosen block size needs a deliberate
+  chunking or packing strategy; do not silently discard its tail.
+- Validation and test data are for evaluation, not model training.
+- This report does not choose the block size automatically.

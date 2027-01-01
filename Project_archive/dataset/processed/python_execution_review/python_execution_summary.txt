@@ -1,0 +1,20 @@
+DSA PYTHON EXECUTION REVIEW SUMMARY
+================================================
+Records selected (content_type python_code/coding): 54
+NEEDS_REVIEW: 7
+OUTPUT_MISMATCH: 5
+PASS_OUTPUT_MATCH: 41
+SYNTAX_ERROR: 1
+
+IMPORTANT SAFETY AND INTERPRETATION NOTES:
+- This runner is a cautious screening tool, not a complete security sandbox.
+- Imports and selected risky operations are blocked from automatic execution.
+- Each accepted program runs in a separate interpreter with a 3-second timeout.
+- Programs requiring input(), imports, or other blocked features are sent for review.
+- PASS_OUTPUT_MATCH means only that captured stdout matches the submitted output.
+- It does NOT prove algorithm correctness for all possible inputs.
+- Review OUTPUT_MISMATCH, RUNTIME_ERROR, TIMEOUT and NEEDS_REVIEW manually.
+
+OUTPUT FILES:
+C:\Users\srisa\Documents\AI-TUTOR\model_training\dataset\processed\python_execution_review\python_execution_report.csv
+C:\Users\srisa\Documents\AI-TUTOR\model_training\dataset\processed\python_execution_review\python_execution_details.jsonl

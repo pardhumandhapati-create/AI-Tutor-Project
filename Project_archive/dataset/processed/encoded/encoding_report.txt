@@ -1,0 +1,46 @@
+DSA DATASET ENCODING REPORT
+============================================================
+Tokenizer: tokenizer\dsa_bpe_v1\tokenizer.json
+BOS token ID: 2
+EOS token ID: 3
+Token count includes BOS and EOS.
+Padding: No
+Truncation: No
+
+TRAIN SPLIT
+----------------------------------------
+Records encoded: 207
+Total tokens (including BOS/EOS): 74024
+Average tokens per record: 357.60
+Minimum tokens per record: 100
+Maximum tokens per record: 912
+Output file: dataset\processed\encoded\train_encoded.jsonl
+
+VALIDATION SPLIT
+----------------------------------------
+Records encoded: 25
+Total tokens (including BOS/EOS): 9489
+Average tokens per record: 379.56
+Minimum tokens per record: 153
+Maximum tokens per record: 761
+Output file: dataset\processed\encoded\validation_encoded.jsonl
+
+TEST SPLIT
+----------------------------------------
+Records encoded: 27
+Total tokens (including BOS/EOS): 9138
+Average tokens per record: 338.44
+Minimum tokens per record: 104
+Maximum tokens per record: 734
+Output file: dataset\processed\encoded\test_encoded.jsonl
+
+OVERALL SUMMARY
+----------------------------------------
+Total records encoded: 259
+Total tokens (including BOS/EOS): 92651
+
+NOTE:
+- Original text-corpus files were not modified.
+- No records were padded or truncated.
+- Review maximum sequence length before choosing the model block size.
+- Encoding converts text to token IDs; it does not train the GPT model.

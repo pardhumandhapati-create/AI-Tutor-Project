@@ -1,0 +1,52 @@
+GPT NEXT-TOKEN DATASET PREPARATION REPORT
+=================================================================
+Block size: 1024
+Padding token ID: 0
+Ignored target label: -100
+Target construction: targets are input token stream shifted by one.
+Records are concatenated within each split; BOS/EOS markers retained.
+
+TRAIN SPLIT
+---------------------------------------------
+Source records: 207
+Tokens in concatenated stream: 74024
+Next-token blocks created: 73
+Valid next-token targets: 74023
+Block size: 1024
+Output file: dataset\processed\lm_ready\train_lm.jsonl
+
+VALIDATION SPLIT
+---------------------------------------------
+Source records: 25
+Tokens in concatenated stream: 9489
+Next-token blocks created: 10
+Valid next-token targets: 9488
+Block size: 1024
+Output file: dataset\processed\lm_ready\validation_lm.jsonl
+
+TEST SPLIT
+---------------------------------------------
+Source records: 27
+Tokens in concatenated stream: 9138
+Next-token blocks created: 9
+Valid next-token targets: 9137
+Block size: 1024
+Output file: dataset\processed\lm_ready\test_lm.jsonl
+
+OVERALL SUMMARY
+---------------------------------------------
+Source records: 259
+Tokens across all split streams: 92651
+Total blocks: 92
+Total valid next-token targets: 92648
+
+IMPORTANT NOTES
+---------------------------------------------
+- Training blocks are created only from the training split.
+- Validation and test blocks remain separate.
+- No validation or test tokens are added to training data.
+- The last incomplete block is padded with PAD ID 0.
+- Target positions added as padding use -100 and must be ignored
+  by the training loss (for PyTorch CrossEntropyLoss, ignore_index=-100).
+- Input and target arrays each have exactly BLOCK_SIZE elements.
+- This prepares examples; it does not train the GPT model.

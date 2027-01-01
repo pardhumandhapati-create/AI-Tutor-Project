@@ -1,0 +1,19 @@
+PYTHON CODE STATIC VALIDATION SUMMARY
+================================================
+Code candidates found: 149
+Syntax parse passed: 137
+Syntax parse failed: 6
+Syntax not checked (missing code): 6
+Records with expected output present: 142
+Records flagged for review: 12
+
+IMPORTANT:
+This script only parses Python syntax and flags selected risky operations.
+It does NOT execute submitted code and does NOT prove algorithm correctness.
+A syntax PASS does not guarantee that a program runs or produces the right answer.
+Do not execute student code that imports or uses file, network, process, or
+dynamic-execution features without a separate security review.
+
+OUTPUT FILES:
+C:\Users\srisa\Documents\AI-TUTOR\model_training\dataset\processed\python_code_review\python_code_candidates.jsonl
+C:\Users\srisa\Documents\AI-TUTOR\model_training\dataset\processed\python_code_review\python_code_static_report.csv

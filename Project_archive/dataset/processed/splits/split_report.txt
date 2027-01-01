@@ -1,0 +1,37 @@
+AI Tutor DSA Corpus - Dataset Split Report
+==========================================
+Input file: AI_Tutor_DSA_Corpus_v1_CLEAN.jsonl
+Random seed: 42
+Split ratios: 80% training / 10% validation / 10% test
+
+Total records: 259
+Training records: 207
+Validation records: 25
+Test records: 27
+
+Category distribution:
+  Algorithms: 35
+  Arrays: 30
+  Graph Algorithms: 5
+  Graphs: 20
+  Linked Lists: 34
+  Queues: 30
+  Searching: 15
+  Sorting: 35
+  Stacks: 15
+  Strings: 20
+  Trees: 20
+
+Content-type distribution:
+  algorithm: 44
+  complexity: 1
+  concept: 54
+  problem: 62
+  python_code: 52
+  worked_example: 46
+
+Important note:
+This is an initial reproducible record-level random split.
+Related or near-duplicate records may appear in different splits.
+Review topic-level leakage before treating test results as a final
+measure of generalization.

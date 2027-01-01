@@ -1,0 +1,45 @@
+DSA DATASET STRUCTURAL VALIDATION REPORT
+==================================================
+Total records read: 275
+Structurally valid candidates: 259
+Records requiring review: 16
+Invalid JSON lines: 0
+
+CATEGORY-WISE DISTRIBUTION
+------------------------------
+Linked Lists: 35
+Arrays: 30
+Strings: 20
+Graph Algorithms: 5
+Stacks: 15
+Queues: 30
+Searching: 25
+Sorting: 35
+Trees: 20
+Graphs: 25
+Algorithms: 35
+
+CONTENT-TYPE DISTRIBUTION
+------------------------------
+concept: 56
+worked_example: 42
+algorithm: 47
+python_code: 54
+problem: 64
+coding: 2
+complexity: 1
+example: 4
+Concept / Definition: 1
+Worked Example: 1
+Algorithm / Step-by-step Method: 1
+Python Program: 1
+Problem Solving / Complexity: 1
+
+INVALID JSON DETAILS
+------------------------------
+None
+
+OUTPUT FILES
+------------------------------
+C:\Users\srisa\Documents\AI-TUTOR\model_training\dataset\processed\structurally_valid_records.jsonl
+C:\Users\srisa\Documents\AI-TUTOR\model_training\dataset\processed\records_needing_review.jsonl

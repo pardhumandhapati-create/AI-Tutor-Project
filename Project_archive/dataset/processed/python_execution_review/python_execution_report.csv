@@ -1,0 +1,221 @@
+﻿input_line,record_id,category,topic,content_type,title,status,actual_output,expected_output,detail,source_file,source_sheet,source_row
+4,,Linked Lists,Circular Linked List,python_code,Create and traverse a circular linked list,PASS_OUTPUT_MATCH,"10
+20
+30
+","10
+20
+30",,25CS2207E - S1 - DataSet/GROUP3_2500032285_DSA.xlsx,Data_Format,5
+7,EX002,Arrays,Array Traversal,python_code,Print All Elements of an Array,OUTPUT_MISMATCH,,10,Actual output does not match submitted expected output.,25CS2207E - S1 - DataSet/Group01_2500030702_DSA.xlsx,Sheet1,3
+8,EX003,Arrays,Array Updating,python_code,Update an Array Element,OUTPUT_MISMATCH,,"[10, 20, 100, 40]",Actual output does not match submitted expected output.,25CS2207E - S1 - DataSet/Group01_2500030702_DSA.xlsx,Sheet1,8
+14,AR004,Arrays,Insertion and deletion,python_code,Insert and delete elements in a Python list,PASS_OUTPUT_MATCH,"After insertion: [10, 20, 25, 30, 40]
+Deleted element: 20
+After deletion: [10, 25, 30, 40]
+","After insertion: [10, 20, 25, 30, 40]
+Deleted element: 20
+After deletion: [10, 25, 30, 40]",,25CS2207E - S1 - DataSet/Group01_2500031079_DSA.xlsx,Data_Format,5
+19,EX007,Arrays,Searching in Arrays,python_code,Find 23 using binary search,PASS_OUTPUT_MATCH,"Found at index 4
+",Found at index 4,,25CS2207E - S1 - DataSet/Group01_2500031427_DSA.xlsx,Data_Format,5
+24,,Arrays,Array Operations,python_code,Python Program: Reverse and Rotate an Array,PASS_OUTPUT_MATCH,"Reversed: [50, 40, 30, 20, 10]
+Left rotated by 2: [30, 40, 50, 10, 20]
+","Reversed: [50, 40, 30, 20, 10]
+Left rotated by 2: [30, 40, 50, 10, 20]",,25CS2207E - S1 - DataSet/Group01_2500031814_DSA.xlsx,DSA_Records,5
+29,EX004,Arrays,Two-pointer Array Problems,python_code,Reverse an array using two pointers,PASS_OUTPUT_MATCH,"[50, 40, 30, 20, 10]
+","[50, 40, 30, 20, 10]",,25CS2207E - S1 - DataSet/Group01_2500032573_DSA.xlsx,Data_Format,5
+31,EX001,Arrays,Array Traversal,python_code,Print the first element of an array,PASS_OUTPUT_MATCH,"5
+",5,,25CS2207E - S1 - DataSet/Group01_2500080179_DSA.xlsx,Arrays Questions,2
+32,EX002,Arrays,Array Insertion,python_code,Insert an element into an array,PASS_OUTPUT_MATCH,"[10, 20, 25, 30, 40]
+","[10, 20, 25, 30, 40]",,25CS2207E - S1 - DataSet/Group01_2500080179_DSA.xlsx,Arrays Questions,3
+33,EX003,Arrays,Array Deletion,python_code,Delete an element from an array,PASS_OUTPUT_MATCH,"[10, 20, 40]
+","[10, 20, 40]",,25CS2207E - S1 - DataSet/Group01_2500080179_DSA.xlsx,Arrays Questions,4
+47,,Strings,String Comparison and Manipulation,python_code,Compare Two Strings Lexicographically and Case-Insensitively,PASS_OUTPUT_MATCH,"Exact equal: False
+Lexicographical s1 < s2: True
+Case-insensitive equal: True
+","Exact equal: False
+Lexicographical s1 < s2: True
+Case-insensitive equal: True",,25CS2207E - S1 - DataSet/Group02_2500032258_DSA.xlsx,DSA_Dataset,8
+48,,Strings,String Comparison and Manipulation,python_code,Build and Manipulate Strings Using join() and Slicing,PASS_OUTPUT_MATCH,"Data Structures and Algorithms
+Data Structures and Python
+","Data Structures and Algorithms
+Data Structures and Python",,25CS2207E - S1 - DataSet/Group02_2500032258_DSA.xlsx,DSA_Dataset,9
+54,,Strings,Common string problem-solving patterns,python_code,Count the frequency of each character in a string,PASS_OUTPUT_MATCH,"b 1
+a 3
+n 2
+","b 1
+a 3
+n 2",,25CS2207E - S1 - DataSet/Group02_2500080011_DSA.xlsx,DSA Records,5
+58,,Linked Lists,Linked-list fundamentals and node structure,python_code,Implement a Node class and display a linked list,PASS_OUTPUT_MATCH,"4 8 12 None
+",4 8 12 None,,25CS2207E - S1 - DataSet/Group03_2500030149_DSA.xlsx,DSA Records,5
+63,,Linked Lists,Singly Linked-List Traversal and Search,python_code,Search for a target value in a singly linked list,PASS_OUTPUT_MATCH,"1
+-1
+","1
+-1",,25CS2207E - S1 - DataSet/Group03_2500030813_DSA.xlsx,DSA Records,5
+66,LL002,Linked Lists,Insertion in Singly Linked List,coding,Insert 5 at beginning of list 10->20->30,OUTPUT_MISMATCH,,5->10->20->30,Actual output does not match submitted expected output.,25CS2207E - S1 - DataSet/Group03_2500031173_DSA.xlsx,Questions,3
+68,LL004,Linked Lists,Insertion in Singly Linked List,coding,Insert 25 after 20 in list 10->20->30,SYNTAX_ERROR,,10->20->25->30,Line 1: invalid syntax,25CS2207E - S1 - DataSet/Group03_2500031173_DSA.xlsx,Questions,5
+73,,Linked Lists,Singly Linked List,python_code,Python deletion by value,PASS_OUTPUT_MATCH,"20 -> 30 -> 40 -> None
+20 -> 40 -> None
+20 -> None
+20 -> None
+","20 -> 30 -> 40 -> None
+20 -> 40 -> None
+20 -> None
+20 -> None",,25CS2207E - S1 - DataSet/Group03_2500031475_DSA.xlsx,Data_Format,5
+76,LL002,Linked Lists,Doubly Linked Lists,python_code,Create a doubly linked list and print it in both directions,OUTPUT_MISMATCH,"10 20 30 
+30 20 10 ","Forward: 10 20 30
+Backward: 30 20 10",Actual output does not match submitted expected output.,25CS2207E - S1 - DataSet/Group03_2500031963_DSA.xlsx,Data_Format,3
+83,,Graph Algorithms,Depth-First Search (DFS),python_code,Implement DFS using a Python stack,PASS_OUTPUT_MATCH,"A B D E F C
+",A B D E F C,,25CS2207E - S1 - DataSet/Group03_2500032121_DSA.xlsx,DSA Records,5
+88,STK004,Stacks,Stack Fundamentals,python_code,Implement a basic stack using a Python list,PASS_OUTPUT_MATCH,"Stack after push: [10, 20, 30]
+Top element: 30
+Popped element: 30
+Stack after pop: [10, 20]
+","Stack after push: [10, 20, 30]
+Top element: 30
+Popped element: 30
+Stack after pop: [10, 20]",,25CS2207E - S1 - DataSet/Group04_2500030163_DSA.xlsx,DSA_Records,5
+93,,Stacks,Stack using linked list,python_code,Implement a stack with linked nodes,PASS_OUTPUT_MATCH,"20
+20
+10
+","20
+20
+10",,25CS2207E - S1 - DataSet/Group04_2500031500_DSA.xlsx,Data_Format,5
+98,,Stacks,"Infix, Postfix and Expression Evaluation",python_code,Write a Python program to evaluate a postfix expression,PASS_OUTPUT_MATCH,"5
+",5,,25CS2207E - S1 - DataSet/Group04_2500032286_DSA_CORRECTED.xlsx,DSA_Records,5
+103,,Queues,Queue fundamentals and FIFO,python_code,Implement Basic FIFO Queue Operations Using collections.deque,NEEDS_REVIEW,,"Queue after enqueues: ['Task A', 'Task B', 'Task C']
+Front element: Task A
+Dequeued element: Task A
+Queue after dequeue: ['Task B', 'Task C']",Imports are not permitted in automatic execution,25CS2207E - S1 - DataSet/Group05_2500030213_DSA-v3.xlsx,Dataset,5
+112,,Queues,Queue Operations,python_code,Complete Python Queue Class with Enqueue and Dequeue Using deque,NEEDS_REVIEW,,"Queue(front -> rear): ['red', 'green', 'blue']
+Dequeued: red
+Queue(front -> rear): ['green', 'blue']
+Error: dequeue from an empty queue",Imports are not permitted in automatic execution,25CS2207E - S1 - DataSet/Group05_2500030853_DSA.xlsx,DSA_Data,9
+118,,Queues,Queue implementation using Python,python_code,Implement a queue in Python,NEEDS_REVIEW,,"10
+20
+[20, 30]",Imports are not permitted in automatic execution,25CS2207E - S1 - DataSet/Group05_2500031283_DSA.xlsx,Data_Format,5
+123,,Queues,Priority Queue and Heap Introduction,python_code,Implementing a Priority Queue Using Python's heapq Module,NEEDS_REVIEW,,"Current heap: [(1, 'Fix critical bug'), (3, 'Write documentation'), (2, 'Review pull request')]
+Highest-priority task (peek): (1, 'Fix critical bug')
+Processing tasks in priority order:
+Priority 1: Fix critical bug
+Priority 2: Review pull request
+Priority 3: Write documentation",Imports are not permitted in automatic execution,25CS2207E - S1 - DataSet/Group05_2500032292_DSA.xlsx,DSA_Records,5
+128,v004,Queues,Queue Applications,python_code,Simulate a printer queue,NEEDS_REVIEW,,"Printing: Report.pdf
+Printing: Notes.docx
+Printing: Assignment.pdf",Imports are not permitted in automatic execution,25CS2207E - S1 - DataSet/Group05_2500080063_DSA.xlsx,Queue Applications,5
+133,,Searching,Binary Search,python_code,Implement iterative binary search,PASS_OUTPUT_MATCH,"4
+-1
+","4
+-1",,25CS2207E - S1 - DataSet/Group06_2500031519_DSA.xlsx,Data_Format,5
+143,,Searching,First/Last Occurrence and Boundary Searches,python_code,"Python program for first, last and boundary positions",PASS_OUTPUT_MATCH,"First occurrence: 2
+Last occurrence: 4
+Lower bound: 2
+Upper bound: 5
+","First occurrence: 2
+Last occurrence: 4
+Lower bound: 2
+Upper bound: 5",,25CS2207E - S1 - DataSet/Group06_2500032379_DSA.xlsx,DSA_Records,5
+148,EX004,Sorting,Sorting Fundamentals and Stability,python_code,Implement Stable Insertion Sort in Python,PASS_OUTPUT_MATCH,"[('Ravi', 80), ('Kiran', 80), ('Anu', 90), ('Meena', 90)]
+","[('Ravi', 80), ('Kiran', 80), ('Anu', 90), ('Meena', 90)]",,25CS2207E - S1 - DataSet/Group07_2500030437_DSA.xlsx,DSA Records,5
+153,,Sorting,Sorting,python_code,Implement Bubble Sort in Python 3,PASS_OUTPUT_MATCH,"Pass 1 : [4, 2, 7, 1, 9]
+Pass 2 : [2, 4, 1, 7, 9]
+Pass 3 : [2, 1, 4, 7, 9]
+Pass 4 : [1, 2, 4, 7, 9]
+Sorted list: [1, 2, 4, 7, 9]
+","Pass 1 : [4, 2, 7, 1, 9]
+Pass 2 : [2, 4, 1, 7, 9]
+Pass 3 : [2, 1, 4, 7, 9]
+Pass 4 : [1, 2, 4, 7, 9]
+Sorted list: [1, 2, 4, 7, 9]",,25CS2207E - S1 - DataSet/Group07_2500030929_DSA_Updated.xlsx,DSA_Records,5
+158,EX007,Sorting,Selection Sort,python_code,Sort a list using selection sort,PASS_OUTPUT_MATCH,"[11, 12, 22, 25, 64]
+","[11, 12, 22, 25, 64]",,25CS2207E - S1 - DataSet/Group07_2500031344_DSA.xlsx,Data_Format,5
+163,,Sorting,Insertion Sort,python_code,Sort a Python list using insertion sort,PASS_OUTPUT_MATCH,"[1, 3, 3, 7, 9]
+","[1, 3, 3, 7, 9]",,25CS2207E - S1 - DataSet/Group07_2500031644_DSA.xlsx,Data_Format,5
+166,EX002,Sorting,Merge Sort,python_code,Merge two sorted lists,PASS_OUTPUT_MATCH,"[1, 2, 5, 6, 9, 10]
+","[1, 2, 5, 6, 9, 10]",,25CS2207E - S1 - DataSet/Group07_2500032093_DSA.xlsx,Merge Sort Dataset,3
+173,,Sorting,Sorting,python_code,Python program to sort a list using Quick Sort,PASS_OUTPUT_MATCH,"Sorted list: [0, 1, 2, 3, 7, 8, 10]
+","Sorted list: [0, 1, 2, 3, 7, 8, 10]",,25CS2207E - S1 - DataSet/Group07_2500032383_DSA.xlsx,DSA Records,5
+178,,Sorting,Non-Comparison Sorting,python_code,Implement Counting Sort for non-negative integers,PASS_OUTPUT_MATCH,"[1, 2, 2, 3, 4]
+","[1, 2, 2, 3, 4]",,25CS2207E - S1 - DataSet/Group07_2500080113_DSA.xlsx.xlsx,DSA Records,5
+183,,Trees,Binary Tree Basics,python_code,"Inspect Basic Binary Tree Terminology (Root, Internal Nodes, Leaves, and Edges) in Python",PASS_OUTPUT_MATCH,"Root: 10
+Internal nodes: [10, 20, 30]
+Leaf nodes: [40, 50, 60]
+Total nodes: 6
+Total edges: 5
+","Root: 10
+Internal nodes: [10, 20, 30]
+Leaf nodes: [40, 50, 60]
+Total nodes: 6
+Total edges: 5",,25CS2207E - S1 - DataSet/Group08_2500030455.xlsx,DSA_Records,5
+188,,Trees,Tree Traversals,python_code,"Python program for preorder, inorder and postorder traversal",OUTPUT_MISMATCH,"Preorder: A B D E C F G 
+Inorder: D B E A F C G 
+Postorder: D E B F G C A ",Preorder: A B D E C F G\nInorder: D B E A F C G\nPostorder: D E B F G C A,Actual output does not match submitted expected output.,25CS2207E - S1 - DataSet/Group08_2500031371_DSA.xlsx,DSA_Records,5
+193,DSA-004,Trees,Level-order traversal,python_code,Python Program for Level-Order Traversal of a Binary Tree,NEEDS_REVIEW,,"Level-order traversal: [1, 2, 3, 4, 5, 6]",Imports are not permitted in automatic execution,25CS2207E - S1 - DataSet/Group08_2500031747_DSA.xlsx,DSA_Records,5
+198,V004,Trees,"Tree height, depth and leaf nodes",python_code,Python program to calculate binary tree height,PASS_OUTPUT_MATCH,"2
+",2,,25CS2207E - S1 - DataSet/Group08_2500080133_DSA.xlsx,DSA_Trees,5
+203,,Graphs,Graph Representation,python_code,Create and print an undirected adjacency matrix,PASS_OUTPUT_MATCH,"  A B C D
+A   0 1 1 0
+B   1 0 0 1
+C   1 0 0 0
+D   0 1 0 0
+","A B C D
+A   0 1 1 0
+B   1 0 0 1
+C   1 0 0 0
+D   0 1 0 0",,25CS2207E - S1 - DataSet/Group09_2500031052_DSA-3.xlsx,Student_Data,5
+208,,Graphs,Breadth-first search (BFS),python_code,Implement Breadth-First Search on an Adjacency List in Python,NEEDS_REVIEW,,"[0, 1, 2, 3, 4, 5]",Imports are not permitted in automatic execution,25CS2207E - S1 - DataSet/Group09_2500031779_DSA.xlsx,Data_Format,5
+213,,Graphs,Connected Components and Path Finding,python_code,Count connected components using DFS in Python,PASS_OUTPUT_MATCH,"['A', 'B', 'C']
+['D', 'E']
+['F']
+Number of components: 3
+","['A', 'B', 'C']
+['D', 'E']
+['F']
+Number of components: 3",,25CS2207E - S1 - DataSet/Group09_2500032486_DSA.xlsx,DSA Records,5
+218,EX004,Graphs,Cycle Detection,python_code,Detect a cycle in an undirected graph using DFS,PASS_OUTPUT_MATCH,"First graph has a cycle: True
+Second graph has a cycle: False
+","First graph has a cycle: True
+Second graph has a cycle: False",,25CS2207E - S1 - DataSet/Group09_2500080151_DSA.xlsx.xlsx,DSA Records,5
+223,,Algorithms,Algorithm Fundamentals,python_code,Python Program: Find the Largest Number and Count Comparisons,PASS_OUTPUT_MATCH,"Largest number: 12
+Comparisons: 3
+","Largest number: 12
+Comparisons: 3",,25CS2207E - S1 - DataSet/Group10_2500030684_DSA.xlsx,DSA_Records,5
+228,4,Algorithms,Recursion and base cases,python_code,Python Program: Calculate the Sum Using Recursion,PASS_OUTPUT_MATCH,"Sum: 15
+",Sum: 15,,25CS2207E - S1 - DataSet/Group10_2500031074_DSA.xlsx,Dataset,5
+233,,Algorithms,Backtracking,python_code,Generate Every Permutation of a List Using Backtracking,PASS_OUTPUT_MATCH,"[1, 2, 3]
+[1, 3, 2]
+[2, 1, 3]
+[2, 3, 1]
+[3, 1, 2]
+[3, 2, 1]
+","[1, 2, 3]
+[1, 3, 2]
+[2, 1, 3]
+[2, 3, 1]
+[3, 1, 2]
+[3, 2, 1]",,25CS2207E - S1 - DataSet/Group10_2500031416_DSA.xlsx,DSA_Backtracking,5
+238,,Algorithms,Backtracking,python_code,Generate All Two-Element Combinations Using Backtracking,PASS_OUTPUT_MATCH,"[1, 2]
+[1, 3]
+[1, 4]
+[2, 3]
+[2, 4]
+[3, 4]
+","[1, 2]
+[1, 3]
+[1, 4]
+[2, 3]
+[2, 4]
+[3, 4]",,25CS2207E - S1 - DataSet/Group10_2500031416_DSA.xlsx,DSA_Backtracking,10
+243,,Algorithms,Dynamic Programming,python_code,How many ways can a person climb 5 stairs by taking 1 or 2 steps at a time?,PASS_OUTPUT_MATCH,"8
+",8,,25CS2207E - S1 - DataSet/Group10_2500032138_DSA_Completed.xlsx,DSA_Records,5
+248,,Algorithms,Dynamic Programming,python_code,Fibonacci using tabulation with exact output,PASS_OUTPUT_MATCH,"8
+",8,,25CS2207E - S1 - DataSet/Group10_2500032519_DSA.xlsx,DSA_Records,5
+253,DCA004,Algorithms,Divide and Conquer,python_code,Implement Merge Sort Using Divide and Conquer,PASS_OUTPUT_MATCH,"Original array: [8, 3, 5, 2, 9, 1]
+Sorted array: [1, 2, 3, 5, 8, 9]
+","Original array: [8, 3, 5, 2, 9, 1]
+Sorted array: [1, 2, 3, 5, 8, 9]",,25CS2207E - S1 - DataSet/Group10_2500080163_DSA.xlsx,DSA Dataset,5
+256,EX002,Linked Lists,Linked List Traversal,python_code,Print linked list values,PASS_OUTPUT_MATCH,"10
+20
+30
+","10
+20
+30",,25CS2207E - S1 - DataSet/Group3_2500080258_DSA.xlsx,Data_Format,3
+258,EX004,Linked Lists,Linked List Searching,python_code,Find 20 in a linked list,PASS_OUTPUT_MATCH,"True
+",True,,25CS2207E - S1 - DataSet/Group3_2500080258_DSA.xlsx,Data_Format,5

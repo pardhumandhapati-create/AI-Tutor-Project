@@ -1,0 +1,38 @@
+
+TINY STORIES BPE TOKENIZER TRAINING REPORT
+
+Training dataset:
+C:\Users\saich\Documents\AI-Tutor-Project\model_training\dataset\processed\tinystories\train.jsonl
+
+Output directory:
+C:\Users\saich\Documents\AI-Tutor-Project\model_training\tokenizer\tinystories_bpe_v1
+
+Algorithm:
+Byte-Level BPE
+
+Target vocabulary size:
+8000
+
+Actual vocabulary size:
+8000
+
+Minimum token frequency:
+2
+
+Special tokens:
+['[PAD]', '[UNK]', '[BOS]', '[EOS]']
+
+Tokenizer trained using:
+Training split only
+
+Validation split used:
+No
+
+Test split used:
+No
+
+Sample token count:
+15
+
+Exact reconstruction:
+True

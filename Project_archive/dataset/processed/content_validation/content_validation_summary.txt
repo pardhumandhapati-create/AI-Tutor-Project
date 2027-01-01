@@ -1,0 +1,44 @@
+DSA DATASET - AUTOMATED CONTENT COMPLETENESS CHECK
+==========================================================
+Input file: C:\Users\srisa\Documents\AI-TUTOR\model_training\dataset\processed\dsa_accepted_records.jsonl
+Total records checked: 259
+Records flagged for manual review: 12
+Records with no automated flags: 247
+
+CATEGORY COUNTS
+------------------------------
+Algorithms: 35
+Arrays: 30
+Graph Algorithms: 5
+Graphs: 20
+Linked Lists: 34
+Queues: 30
+Searching: 15
+Sorting: 35
+Stacks: 15
+Strings: 20
+Trees: 20
+
+CONTENT-TYPE COUNTS
+------------------------------
+algorithm: 44
+coding: 2
+complexity: 1
+concept: 54
+example: 4
+problem: 62
+python_code: 52
+worked_example: 40
+
+IMPORTANT LIMITATION
+------------------------------
+These checks identify missing fields, placeholders, inconsistent labels,
+short content, and possible exact duplicates. They do NOT verify DSA
+conceptual correctness, algorithm logic, Python execution, expected output,
+or the accuracy of complexity claims. Those require separate review.
+
+OUTPUT FILES
+------------------------------
+C:\Users\srisa\Documents\AI-TUTOR\model_training\dataset\processed\content_validation\records_for_manual_review.jsonl
+C:\Users\srisa\Documents\AI-TUTOR\model_training\dataset\processed\content_validation\content_validation_report.csv
+C:\Users\srisa\Documents\AI-TUTOR\model_training\dataset\processed\content_validation\content_validation_report.xlsx
